@@ -1,0 +1,6 @@
+{
+  "name": "Dlicom Hill Climb",
+  "description": "A 3D side-view hill climbing motorcycle and off-road vehicle game featuring the Dlicom mascot, Dlicom coins, five 3D environments, and vehicle upgrades.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
